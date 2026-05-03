@@ -1,0 +1,13 @@
+
+---
+
+# 📦 requirements.txt
+
+```txt
+sentence-transformers
+numpy
+scikit-learn
+networkx
+matplotlib
+ripser
+persim
